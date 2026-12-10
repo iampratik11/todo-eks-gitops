@@ -71,7 +71,7 @@ jobs:
             git add kubernetes/backend.yaml kubernetes/frontend.yaml
 
             git commit \
-              -m "Update application images to ${CIRCLE_SHA1}"
+              -m "Update application images to ${CIRCLE_SHA1} [skip ci]"
 
             git push origin master
 
@@ -79,3 +79,4 @@ workflows:
   ci:
     jobs:
       - build-and-push
+
