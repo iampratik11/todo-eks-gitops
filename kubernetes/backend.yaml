@@ -18,7 +18,7 @@ spec:
       serviceAccountName: todo-backend
       containers:
         - name: todo-backend
-          image: 777498961271.dkr.ecr.us-east-1.amazonaws.com/todo-backend:1.0
+          image: 777498961271.dkr.ecr.us-east-1.amazonaws.com/todo-backend:0eb5bdf78c80a3d716785e4a336acd55f2d4cb50
           ports:
             - containerPort: 8000
           env:
